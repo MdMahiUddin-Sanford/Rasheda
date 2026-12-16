@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>চাকরির প্রস্তুতি — হোম</title>
+<style>
+:root{--g:#006a4e;--g2:#e8f5ef;--bg:#f6f8fa;--card:#fff;--t:#1f2328;--m:#59636e;--bd:#d0d7de}
+*{box-sizing:border-box}
+body{margin:0;font-family:"Noto Sans Bengali","Hind Siliguri","SolaimanLipi","Nirmala UI",system-ui,sans-serif;background:var(--bg);color:var(--t);line-height:1.7}
+header{background:linear-gradient(135deg,#1f2a44,#2d3f66);color:#fff;padding:26px 20px}
+.w{max-width:1100px;margin:0 auto}
+header h1{margin:0;font-size:1.7rem}
+header p{margin:4px 0 0;opacity:.85;font-size:.95rem}
+main{padding:22px 20px}
+.sec-t{font-size:1.05rem;color:var(--m);margin:4px 0 12px;font-weight:600}
+.job{background:var(--card);border:1px solid var(--bd);border-radius:14px;margin-bottom:18px;overflow:hidden}
+.jh{display:flex;align-items:center;gap:14px;padding:16px 20px;cursor:pointer;user-select:none}
+.jh:hover{background:#fafbfc}
+.jh .ic{font-size:2rem;width:54px;height:54px;border-radius:12px;display:grid;place-items:center;background:var(--g2);flex:none}
+.jh h2{margin:0;font-size:1.2rem;color:var(--g)}
+.jh .sub{color:var(--m);font-size:.88rem}
+.jh .meta{margin-left:auto;display:flex;gap:8px;flex-wrap:wrap;justify-content:flex-end}
+.pill{background:var(--g2);color:var(--g);border-radius:20px;padding:2px 10px;font-size:.8rem;white-space:nowrap}
+.chev{font-size:1.1rem;color:var(--m);transition:.2s;flex:none}
+.job.open .chev{transform:rotate(90deg)}
+.jb{display:none;border-top:1px solid var(--bd);padding:16px 20px 20px;background:#fcfdfd}
+.job.open .jb{display:block}
+.grp{margin-bottom:14px}
+.grp h3{margin:0 0 8px;font-size:.95rem;color:var(--m)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:10px}
+a.it{display:flex;gap:10px;align-items:flex-start;text-decoration:none;color:inherit;background:#fff;border:1px solid var(--bd);border-radius:10px;padding:10px 12px;transition:.15s}
+a.it:hover{border-color:var(--g);box-shadow:0 2px 8px rgba(0,106,78,.12);transform:translateY(-1px)}
+a.it .i{font-size:1.3rem;line-height:1.3}
+a.it b{display:block;font-size:.95rem}
+a.it span{display:block;color:var(--m);font-size:.8rem;line-height:1.45}
+a.it.hl{border-color:var(--g);background:var(--g2)}
+.stats{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:14px}
+.stats div{background:#fff;border:1px solid var(--bd);border-radius:10px;padding:6px 14px;font-size:.85rem;color:var(--m)}
+.stats b{color:var(--t);font-size:1rem;margin-right:4px}
+.soon{border:2px dashed var(--bd);border-radius:14px;padding:16px 20px;color:var(--m);text-align:center;font-size:.9rem}
+footer{color:var(--m);font-size:.8rem;text-align:center;padding:10px 20px 30px}
+@media(max-width:600px){.jh{flex-wrap:wrap}.jh .meta{margin-left:0;width:100%;justify-content:flex-start}}
+</style>
+</head>
+<body>
+<header><div class="w">
+  <h1>🎯 চাকরির প্রস্তুতি</h1>
+  <p>একটি চাকরি বেছে নিন: সেই পরীক্ষার বিশ্লেষণ, সিলেবাস, বিগত প্রশ্ন, টেস্ট ও প্রস্তুতি এক জায়গায়</p>
+</div></header>
+
+<main class="w">
+  <div class="sec-t">চাকরির তালিকা</div>
+  <div id="jobs"></div>
+  <div class="soon">➕ নতুন চাকরির প্রস্তুতি এখানে যোগ হবে</div>
+</main>
+<footer>সব পেজ ইন্টারনেট ছাড়াই চলে। টেস্টের ফলাফল শুধু এই ব্রাউজারে সংরক্ষিত থাকে।</footer>
+
+<script>
+const BN=n=>String(n).replace(/\d/g,d=>'০১২৩৪৫৬৭৮৯'[d]);
+// To add a job: create its folder next to BangladeshBankAD and add one entry here.
+const JOBS=[{
+  id:'bbad', icon:'🏦', dir:'BangladeshBankAD/',
+  name:'বাংলাদেশ ব্যাংক — সহকারী পরিচালক (এডি)',
+  sub:'প্রিলিমিনারি (১০০ নম্বর, ১ ঘণ্টা, −০.২৫) → লিখিত → ভাইভা',
+  pills:['১৫টি বিগত প্রশ্নপত্র','১৩৮৫টি প্রশ্ন','১৯৯০–২০২৬'],
+  groups:[
+    {t:'📌 শুরু করুন', items:[
+      ['index.html','🏠','প্রস্তুতি হাব','সবকিছুর হোম পেজ'],
+      ['index.html#exam','📋','পরীক্ষার কাঠামো','প্রিলি, লিখিত ও ভাইভার ধাপ'],
+    ]},
+    {t:'📊 বিশ্লেষণ ও সিলেবাস', items:[
+      ['index.html#analysis','📊','প্রশ্ন বিশ্লেষণ','বিষয়ভিত্তিক প্রশ্নের ধারা ও প্রবণতা'],
+      ['index.html#syllabus','📚','সিলেবাস (চেকলিস্ট)','অগ্রগতি ট্র্যাক করার সুবিধাসহ'],
+      ['syllabus.html','📄','প্রিলিমিনারি সিলেবাস (পূর্ণ)','বিস্তারিত সিলেবাস, প্রিন্টযোগ্য'],
+    ]},
+    {t:'📝 বিগত প্রশ্ন ও টেস্ট', items:[
+      ['past-papers.html','🗂️','বিগত প্রশ্ন ও ব্যাখ্যা','১৫টি সেট — পড়ুন বা টাইমড টেস্ট দিন',true],
+      ['index.html#test','⏱️','মডেল টেস্ট','বিষয়ভিত্তিক অনুশীলন টেস্ট'],
+    ]},
+    {t:'🗓️ প্রস্তুতি', items:[
+      ['index.html#plan','🗓️','প্রস্তুতি পরিকল্পনা','সপ্তাহভিত্তিক রুটিন'],
+      ['index.html#written','✍️','লিখিত ও ভাইভা','প্রিলির পরের ধাপের প্রস্তুতি'],
+      ['index.html#res','🔗','রিসোর্স','বই, ওয়েবসাইট ও অফিসিয়াল লিংক'],
+    ]},
+  ],
+  stats(){
+    const s=[];
+    try{const d=JSON.parse(localStorage.getItem('bbad-pyq')||'{}');const h=d.hist||[];
+      if(h.length){s.push(['টেস্ট দিয়েছেন',BN(h.length)+'টি']);
+        const best=Math.max(...h.map(x=>x.tot?x.net*100/x.tot:0));s.push(['সেরা',BN(Math.round(best))+'%']);}
+      const w=Object.keys(d.wrong||{}).length;if(w)s.push(['ভুলের খাতায়',BN(w)+'টি']);}catch(e){}
+    return s;
+  }
+}];
+
+const el=document.getElementById('jobs');
+el.innerHTML=JOBS.map(j=>{
+  const st=j.stats?j.stats():[];
+  return `<div class="job open" id="${j.id}">
+  <div class="jh"><div class="ic">${j.icon}</div>
+    <div><h2>${j.name}</h2><div class="sub">${j.sub}</div></div>
+    <div class="meta">${j.pills.map(p=>`<span class="pill">${p}</span>`).join('')}</div>
+    <div class="chev">▶</div></div>
+  <div class="jb">
+    ${st.length?`<div class="stats">${st.map(([k,v])=>`<div><b>${v}</b>${k}</div>`).join('')}</div>`:''}
+    ${j.groups.map(g=>`<div class="grp"><h3>${g.t}</h3><div class="grid">${g.items.map(([h,i,b,s,hl])=>
+      `<a class="it${hl?' hl':''}" href="${j.dir}${h}"><div class="i">${i}</div><div><b>${b}</b><span>${s}</span></div></a>`).join('')}</div></div>`).join('')}
+  </div></div>`;}).join('');
+el.querySelectorAll('.jh').forEach(h=>h.onclick=()=>h.parentElement.classList.toggle('open'));
+</script>
+</body>
+</html>
