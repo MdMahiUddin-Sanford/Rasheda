@@ -34,14 +34,14 @@ th,td{border:1px solid var(--bd);padding:8px 10px;text-align:left;vertical-align
 th{background:var(--pri);color:#fff}
 tr:nth-child(even) td{background:#f6f8fa}
 ul{padding-left:22px}
-li.task{list-style:none;margin-left:-22px;padding:3px 6px;border-radius:6px}
+li.task{cursor:pointer;list-style:none;margin-left:-22px;padding:3px 6px;border-radius:6px}
 li.task:hover{background:var(--pri2)}
 li.task > ul{margin-left:6px}
 li.task.done > *:not(ul){}
 li.task.done{color:var(--mut)}
 li.task.done > strong,li.task.done{text-decoration:line-through;text-decoration-color:#8c959f}
 li.task li{text-decoration:none}
-input.tk{width:17px;height:17px;vertical-align:-3px;accent-color:var(--pri);cursor:pointer;margin-right:4px}
+input.tk{width:20px;height:20px;vertical-align:-4px;accent-color:var(--pri);cursor:pointer;margin-right:4px}
 .b{font-size:.8rem;padding:0 6px;border-radius:10px;white-space:nowrap}
 .b3{background:#ffe3e3;color:#c8102e}.b2{background:#fff3cd;color:#9a6700}.b1{background:#e7ecf0;color:#59636e}
 a{color:#0969da}
@@ -49,7 +49,7 @@ hr{display:none}
 footer{text-align:center;color:var(--mut);font-size:.8rem;padding:20px}
 @media(max-width:850px){nav{display:none}.wrap{padding:12px}header{position:static}}
 @media print{header{position:static;background:#006a4e!important;-webkit-print-color-adjust:exact;print-color-adjust:exact}.tools,nav{display:none}section.card{break-inside:avoid-page;border:none}.wrap{padding:0}}
-</style>
+input[type=checkbox]{width:20px;height:20px;vertical-align:-4px;cursor:pointer}label{cursor:pointer}@media(max-width:600px){.mtbl{display:block;overflow-x:auto;-webkit-overflow-scrolling:touch}}</style>
 </head>
 <body>
 <header>
@@ -72,7 +72,7 @@ footer{text-align:center;color:var(--mut);font-size:.8rem;padding:20px}
 <hr>
 <h2>০. টার্গেট স্কোর</h2>
 <p>বণ্টন ধরা হয়েছে ২০২৬ সালের ধরন অনুযায়ী, মোট ১০০ নম্বর, ১ ঘণ্টা, প্রতি ভুলে −০.২৫।</p>
-<table>
+<table class="mtbl">
 <thead>
 <tr>
 <th>বিষয়</th>
@@ -325,7 +325,7 @@ footer{text-align:center;color:var(--mut);font-size:.8rem;padding:20px}
 </ul>
 <hr>
 <h2>৭. ১২ সপ্তাহের পরিকল্পনা (দিনে ৪–৫ ঘণ্টা)</h2>
-<table>
+<table class="mtbl">
 <thead>
 <tr>
 <th>সপ্তাহ</th>
@@ -452,6 +452,8 @@ footer{text-align:center;color:var(--mut);font-size:.8rem;padding:20px}
   window.toggleAll=()=>window.scrollTo({top:0,behavior:'smooth'});
   update();
 })();
+
+document.querySelectorAll('li.task').forEach(li=>li.addEventListener('click',e=>{if(e.target.closest('input,a'))return;const c=li.querySelector('input.tk');if(c)c.click();}));
 </script>
 </body>
 </html>
