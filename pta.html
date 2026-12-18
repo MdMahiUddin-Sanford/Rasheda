@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>প্রাথমিক সহকারী শিক্ষক নিয়োগ (চট্টগ্রাম) — প্রস্তুতি হাব</title>
+<style>
+:root{--g:#006a4e;--g2:#e8f5ef;--r:#c8102e;--bg:#f6f8fa;--card:#fff;--t:#1f2328;--m:#59636e;--bd:#d0d7de}
+*{box-sizing:border-box}
+body{margin:0;font-family:"Noto Sans Bengali","Hind Siliguri","SolaimanLipi","Nirmala UI",system-ui,sans-serif;background:var(--bg);color:var(--t);line-height:1.7}
+header{background:linear-gradient(135deg,#006a4e,#0b6e4f 60%,#c8102e);color:#fff;padding:22px 20px 0}
+header h1{margin:0;font-size:1.6rem}
+header p{margin:2px 0 14px;opacity:.9;font-size:.92rem}
+.tabs{display:flex;gap:4px;overflow-x:auto;max-width:1150px;margin:0 auto}
+.tabs button{background:transparent;color:#fff;border:0;padding:10px 16px;font:inherit;cursor:pointer;border-radius:8px 8px 0 0;white-space:nowrap;opacity:.85}
+.tabs a{color:#fff;padding:10px 16px;text-decoration:none;white-space:nowrap;background:rgba(255,255,255,.15);border-radius:8px 8px 0 0}a.tile{display:block;text-decoration:none;color:inherit}
+.tabs button.on{background:var(--bg);color:var(--g);font-weight:700;opacity:1}
+.hd{max-width:1150px;margin:0 auto}.crumb{display:inline-block;color:#fff;opacity:.85;text-decoration:none;font-size:.88rem;margin-bottom:4px}.crumb:hover{opacity:1;text-decoration:underline}
+main{max-width:1150px;margin:0 auto;padding:20px}
+.pane{display:none}.pane.on{display:block}
+.card{background:var(--card);border:1px solid var(--bd);border-radius:12px;padding:14px 22px 18px;margin-bottom:18px}
+h2{color:var(--g);margin:6px 0 10px;border-bottom:2px solid var(--g2);padding-bottom:6px}
+h3{margin:16px 0 6px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:14px}
+.tile{background:var(--card);border:1px solid var(--bd);border-radius:12px;padding:16px;cursor:pointer;transition:.15s}
+.tile:hover{border-color:var(--g);box-shadow:0 4px 12px rgba(0,106,78,.12);transform:translateY(-2px)}
+.tile .i{font-size:1.8rem}.tile b{display:block;color:var(--g);font-size:1.05rem}.tile span{color:var(--m);font-size:.88rem}
+.stat{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin:10px 0}
+.stat div{background:var(--g2);border-radius:10px;padding:12px;text-align:center}
+.stat b{display:block;font-size:1.5rem;color:var(--g)}
+.stat span{font-size:.85rem;color:var(--m)}
+table{border-collapse:collapse;width:100%;font-size:.92rem;margin:10px 0}
+.tw{overflow-x:auto}
+th,td{border:1px solid var(--bd);padding:7px 10px;text-align:left;vertical-align:top}
+th{background:var(--g);color:#fff}
+tr:nth-child(even) td{background:#f6f8fa}
+.note{background:#fff8e1;border-left:4px solid #f0b429;padding:10px 14px;border-radius:6px;margin:10px 0;font-size:.92rem}
+.legend{display:flex;flex-wrap:wrap;gap:12px;font-size:.85rem;margin:8px 0}
+.legend i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:4px;vertical-align:-1px}
+.srow{display:flex;align-items:center;gap:10px;margin:6px 0}
+.srow .y{width:70px;font-size:.85rem;text-align:right;flex-shrink:0}
+.sbar{flex:1;display:flex;height:24px;border-radius:5px;overflow:hidden;background:#eee}
+.sbar div{height:100%;font-size:.7rem;color:#fff;display:flex;align-items:center;justify-content:center;overflow:hidden}
+.hbar{display:flex;align-items:center;gap:10px;margin:6px 0}
+.hbar .l{width:170px;font-size:.88rem;flex-shrink:0}
+.hbar .b{flex:1;background:#eee;border-radius:5px;height:20px;position:relative}
+.hbar .b div{height:100%;border-radius:5px}
+.hbar .b em{position:absolute;right:6px;top:0;font-size:.78rem;font-style:normal;line-height:20px}
+.btn{background:var(--g);color:#fff;border:0;padding:9px 18px;border-radius:8px;font:inherit;cursor:pointer;text-decoration:none;display:inline-block}
+.btn:hover{background:#00563f}.btn.alt{background:#fff;color:var(--g);border:1px solid var(--g)}
+.btn.red{background:var(--r)}
+ul{padding-left:22px}
+.pri{font-size:.78rem;padding:1px 8px;border-radius:10px}
+.p3{background:#ffe3e3;color:#c8102e}.p2{background:#fff3cd;color:#9a6700}.p1{background:#e7ecf0;color:#59636e}
+/* quiz */
+.qbar{position:sticky;top:0;z-index:5;background:#fff;border:1px solid var(--bd);border-radius:10px;padding:10px 16px;display:flex;flex-wrap:wrap;gap:14px;align-items:center;margin-bottom:14px;box-shadow:0 2px 8px rgba(0,0,0,.06)}
+.timer{font-weight:700;font-size:1.2rem;color:var(--r)}
+.q{background:#fff;border:1px solid var(--bd);border-radius:10px;padding:12px 16px;margin-bottom:10px}
+.q .h{font-weight:600}.q .tag{font-size:.75rem;background:var(--g2);color:var(--g);padding:1px 8px;border-radius:10px;margin-left:6px}
+.q .rep{background:#ffe3e3;color:var(--r)}
+.q label{display:block;padding:5px 10px;border-radius:6px;cursor:pointer;margin:3px 0;border:1px solid transparent}
+.q label:hover{background:var(--g2)}
+.q input{margin-right:8px;accent-color:var(--g)}
+.q.done label.ok{background:#dafbe1;border-color:#4ac26b}
+.q.done label.bad{background:#ffebe9;border-color:#ff8182}
+.q .ex{display:none;margin-top:6px;font-size:.88rem;color:var(--m);background:#f6f8fa;padding:6px 10px;border-radius:6px}
+.q.done .ex{display:block}
+.res{display:none}.res.on{display:block}
+.filters{display:flex;flex-wrap:wrap;gap:6px}
+.filters label{background:var(--g2);padding:3px 10px;border-radius:14px;font-size:.85rem;cursor:pointer}
+.check li{list-style:none;margin-left:-22px}
+.check input{accent-color:var(--g);margin-right:6px}
+footer{text-align:center;color:var(--m);font-size:.8rem;padding:20px}
+@media(max-width:600px){.hbar .l{width:110px}.srow .y{width:55px}main{padding:12px}}
+@media print{.tabs,.qbar{display:none}.pane{display:block!important}}
+input[type=checkbox]{width:20px;height:20px;vertical-align:-4px;cursor:pointer}label{cursor:pointer}@media(max-width:600px){.mtbl{display:block;overflow-x:auto;-webkit-overflow-scrolling:touch}}.hbar{display:flex}a.hbar:hover .l{color:var(--g);text-decoration:underline}.qa dt{font-weight:700;margin-top:10px}.qa dd{margin:2px 0 0 0;color:#333}.tw table{min-width:520px}
+</style>
+</head>
+<body>
+<header>
+  <div class="hd">
+    <a class="crumb" href="index.html">← সব চাকরির প্রস্তুতি</a>
+    <h1>🏫 সরকারি প্রাথমিক বিদ্যালয় সহকারী শিক্ষক — প্রস্তুতি হাব (📍 চট্টগ্রাম)</h1>
+    <p>২০০৫–২০২৬ সালের ৭৮টি প্রশ্নপত্রের ৫১৬২টি প্রশ্ন বিশ্লেষণ, সিলেবাস, মডেল টেস্ট, প্রস্তুতির পরিকল্পনা ও ভাইভা</p>
+  </div>
+  <nav class="tabs" id="tabs">
+    <button data-t="home" class="on">🏠 হোম</button>
+    <button data-t="exam">📋 পরীক্ষার কাঠামো</button>
+    <button data-t="analysis">📊 প্রশ্ন বিশ্লেষণ</button>
+    <a href="pta-syllabus.html">📚 সিলেবাস ও টপিক টেস্ট</a>
+    <a href="pta-past-papers.html">🗂️ বিগত প্রশ্ন ও টেস্ট</a>
+    <button data-t="test">📝 মডেল টেস্ট</button>
+    <button data-t="plan">🗓️ প্রস্তুতি পরিকল্পনা</button>
+    <button data-t="viva">🎤 ভাইভা</button>
+    <button data-t="res">🔗 রিসোর্স</button>
+  </nav>
+</header>
+
+<main>
+<!-- HOME -->
+<section class="pane on" id="home">
+  <div class="card">
+    <h2>এক নজরে</h2>
+    <div class="stat">
+      <div><b>৭৮টি</b><span>বিশ্লেষণ করা প্রশ্নপত্র (২০০৫–২০২৬)</span></div>
+      <div><b>৯০</b><span>লিখিত (MCQ) নম্বর, সময় ৯০ মিনিট</span></div>
+      <div><b>−০.২৫</b><span>প্রতিটি ভুল উত্তরে</span></div>
+      <div><b>৭৫+</b><span>নিরাপদ লক্ষ্য (নেট, ৯০-এর মধ্যে)</span></div>
+      <div id="homeProg"><b>০%</b><span>সিলেবাসে আপনার অগ্রগতি</span></div>
+      <div id="homeBest"><b>—</b><span>মডেল টেস্টে সেরা স্কোর</span></div>
+    </div>
+    <div class="note">⚠️ বিগত প্রশ্ন অনলাইনে সংকলিত (chakribangla.com), অফিসিয়াল নয়। নিয়োগ বিধি, পদসংখ্যা ও তারিখ সবসময় সর্বশেষ বিজ্ঞপ্তি থেকে মিলিয়ে নিন: <a href="https://dpe.gov.bd" target="_blank" rel="noopener">dpe.gov.bd</a></div>
+  </div>
+  <div class="grid">
+    <div class="tile" data-go="exam"><div class="i">📋</div><b>পরীক্ষার কাঠামো</b><span>২০২৫ বিধিমালা, নম্বর-বণ্টন, কোটা, উপজেলাভিত্তিক মেধাতালিকা</span></div>
+    <div class="tile" data-go="analysis"><div class="i">📊</div><b>প্রশ্ন বিশ্লেষণ</b><span>বিষয় ও টপিকভিত্তিক বণ্টন, বারবার আসা প্রশ্ন</span></div>
+    <a class="tile" href="pta-syllabus.html"><div class="i">📚</div><b>সিলেবাস ও টপিক টেস্ট</b><span>৫৬টি টপিক — প্রতিটিতে বিস্তারিত নোট, ২০টির টেস্ট (প্রতিবার নতুন) ও বিগত প্রশ্ন</span></a>
+    <a class="tile" href="pta-past-papers.html" style="border-color:var(--g);background:var(--g2)"><div class="i">🗂️</div><b>বিগত প্রশ্ন (২০০৫–২০২৬)</b><span>৭৮টি সেট, ৫১৬২টি প্রশ্ন, ব্যাখ্যাসহ। সাল/বিষয়/টপিক অনুযায়ী টেস্ট, 📍 চট্টগ্রামের সেট আলাদা</span></a>
+    <div class="tile" data-go="test"><div class="i">📝</div><b>মডেল টেস্ট</b><span>২০২৫ প্যাটার্নে ৯০ প্রশ্ন, ৯০ মিনিট — প্রতিবার নতুন প্রশ্ন</span></div>
+    <div class="tile" data-go="plan"><div class="i">🗓️</div><b>প্রস্তুতি পরিকল্পনা</b><span>৮ সপ্তাহের রুটিন ও পরীক্ষার হলের কৌশল</span></div>
+    <div class="tile" data-go="viva"><div class="i">🎤</div><b>ভাইভা</b><span>সম্ভাব্য প্রশ্ন, চট্টগ্রাম ও প্রাথমিক শিক্ষা, কাগজপত্র</span></div>
+  </div>
+</section>
+
+<!-- EXAM -->
+<section class="pane" id="exam">
+  <div class="card">
+    <h2>📋 নিয়োগ প্রক্রিয়া (সরকারি প্রাথমিক বিদ্যালয় শিক্ষক নিয়োগ বিধিমালা, ২০২৫)</h2>
+    <div class="tw"><table>
+      <tr><th>ধাপ</th><th>নম্বর</th><th>পাশ নম্বর</th><th>বিবরণ</th></tr>
+      <tr><td>লিখিত (MCQ)</td><td>৯০</td><td>৪৫</td><td>সময় ৯০ মিনিট (১ ঘণ্টা ৩০ মিনিট), OMR শিটে উত্তর, প্রতি ভুলে −০.২৫</td></tr>
+      <tr><td>মৌখিক (ভাইভা)</td><td>১০</td><td>৫</td><td>লিখিত পাশ করা প্রার্থীরা ডাক পান</td></tr>
+      <tr><td><b>মোট</b></td><td><b>১০০</b></td><td></td><td>লিখিত + ভাইভার যোগফলে <b>উপজেলাভিত্তিক মেধাতালিকা</b></td></tr>
+    </table></div>
+    <h3>লিখিত পরীক্ষার বিষয়ভিত্তিক নম্বর</h3>
+    <div class="tw"><table>
+      <tr><th>বিষয়</th><th>নম্বর</th><th>যা আসে</th></tr>
+      <tr><td>বাংলা</td><td>২৫</td><td>ব্যাকরণ (বানান, সমাস, সন্ধি, বাগধারা, শব্দ) ও সাহিত্য</td></tr>
+      <tr><td>ইংরেজি</td><td>২৫</td><td>Grammar, Vocabulary, Spelling, Idioms</td></tr>
+      <tr><td>গণিত ও দৈনন্দিন বিজ্ঞান</td><td>২০</td><td>পাটিগণিত, বীজগণিত, জ্যামিতি ও সাধারণ বিজ্ঞান</td></tr>
+      <tr><td>সাধারণ জ্ঞান (বাংলাদেশ ও আন্তর্জাতিক)</td><td>২০</td><td>বাংলাদেশ, মুক্তিযুদ্ধ, সংবিধান, আন্তর্জাতিক ও সাম্প্রতিক</td></tr>
+    </table></div>
+    <p class="small">২০২৬ সালের (৯ জানুয়ারি) প্রশ্নপত্রে বাস্তবে এসেছিল বাংলা ২৩, English ২৫, গণিত ২০, সাধারণ জ্ঞান ২২টি।</p>
+  </div>
+  <div class="card">
+    <h2>✅ যোগ্যতা ও কোটা</h2>
+    <ul>
+      <li><b>শিক্ষাগত যোগ্যতা:</b> যেকোনো বিষয়ে স্নাতক বা সমমান, কমপক্ষে দ্বিতীয় শ্রেণি (CGPA ৪-এ ২.২৫ বা ৫-এ ২.৮০)। কোনো স্তরে তৃতীয় বিভাগ গ্রহণযোগ্য নয়।</li>
+      <li><b>বয়স:</b> বিজ্ঞপ্তিতে উল্লেখিত সীমা দেখুন (সাধারণত সর্বোচ্চ ৩০ বছর; কোটায় কিছু ছাড় থাকে)।</li>
+      <li><b>বেতন:</b> ১৩তম গ্রেড (৳১১,০০০–২৬,৫৯০)।</li>
+      <li><b>মেধা কোটা ৯৩%:</b> এর মধ্যে ২০% বিজ্ঞান বিষয়ে স্নাতক এবং ৮০% অন্যান্য বিষয়ের প্রার্থী।</li>
+      <li><b>অন্যান্য কোটা ৭%:</b> এর মধ্যে ৫% বীর মুক্তিযোদ্ধা, শহীদ মুক্তিযোদ্ধা ও বীরাঙ্গনার সন্তান; বাকিটা ক্ষুদ্র নৃগোষ্ঠী ও প্রতিবন্ধী প্রার্থী।</li>
+      <li>আগের <b>৬০% নারী কোটা</b> ও <b>২০% পোষ্য কোটা ২০২৫ বিধিমালায় বাতিল</b> হয়েছে। তাই এখন সবাইকে মেধায় প্রতিযোগিতা করতে হবে।</li>
+    </ul>
+    <div class="note">📍 <b>চট্টগ্রামের প্রার্থীদের জন্য:</b> নিয়োগ হয় স্থায়ী ঠিকানার <b>উপজেলা/থানাভিত্তিক</b> শূন্যপদ ও মেধাতালিকা থেকে। আপনার উপজেলায় পদ কম হলে কাট-অফ বেশি উঠবে, তাই নিরাপদ লক্ষ্য নেট ৭৫+ রাখুন। ২০২৫ সালের ২য় ধাপের (৪,১৬৬ পদ) বিজ্ঞপ্তি ছিল শুধু ঢাকা ও চট্টগ্রাম বিভাগের জন্য। তিন পার্বত্য জেলায় নিয়োগ আলাদাভাবে হয়।</div>
+  </div>
+  <div class="card">
+    <h2>🗓️ সর্বশেষ নিয়োগ চক্র (২০২৫–২৬)</h2>
+    <div class="tw"><table>
+      <tr><th>তারিখ</th><th>ঘটনা</th></tr>
+      <tr><td>আগস্ট ২০২৫</td><td>সরকারি প্রাথমিক বিদ্যালয় শিক্ষক নিয়োগ বিধিমালা, ২০২৫ জারি</td></tr>
+      <tr><td>৫ নভেম্বর ২০২৫</td><td>১ম ধাপের বিজ্ঞপ্তি — ৬ বিভাগে ১০,২১৯টি পদ</td></tr>
+      <tr><td>১২ নভেম্বর ২০২৫</td><td>২য় ধাপের বিজ্ঞপ্তি — ঢাকা ও চট্টগ্রাম বিভাগে ৪,১৬৬টি পদ (মোট ১৪,৩৮৫)</td></tr>
+      <tr><td>৯ জানুয়ারি ২০২৬</td><td>লিখিত পরীক্ষা (৬১ জেলায়)</td></tr>
+      <tr><td>২১ জানুয়ারি ২০২৬</td><td>লিখিত ফল — ৬৯,২৬৫ জন ভাইভায় উত্তীর্ণ</td></tr>
+      <tr><td>৮ ফেব্রুয়ারি ২০২৬</td><td>চূড়ান্ত ফল — ১৪,৩৮৪ জন নির্বাচিত</td></tr>
+    </table></div>
+    <p>অর্থাৎ ভাইভায় ডাক পাওয়াদের মধ্যে প্রায় <b>৫ জনে ১ জন</b> চূড়ান্তভাবে নির্বাচিত হয়েছেন। লিখিততে যত বেশি নম্বর, তত নিশ্চিত নিয়োগ।</p>
+    <p>পরবর্তী বিজ্ঞপ্তির জন্য নিয়মিত দেখুন: <a href="https://dpe.gov.bd" target="_blank" rel="noopener">dpe.gov.bd</a> ও <a href="https://dpe.teletalk.com.bd" target="_blank" rel="noopener">dpe.teletalk.com.bd</a></p>
+  </div>
+</section>
+
+<!-- ANALYSIS -->
+<section class="pane" id="analysis">
+  <div class="card">
+    <h2>📊 বিষয়ভিত্তিক বণ্টন (সব প্রশ্নপত্র মিলিয়ে)</h2>
+    <div class="stat"><div><b>২৩%</b><span>বাংলা (১১৮৩টি প্রশ্ন)</span></div><div><b>২৩%</b><span>English (১১৯৬টি প্রশ্ন)</span></div><div><b>২৩%</b><span>গণিত (১১৭৫টি প্রশ্ন)</span></div><div><b>৩১%</b><span>সাধারণ জ্ঞান (১৬০৮টি প্রশ্ন)</span></div></div>
+    <h3>সাল অনুযায়ী বণ্টন</h3>
+    <div class="legend"><span><i style="background:#0969da"></i>বাংলা</span><span><i style="background:#1a7f37"></i>English</span><span><i style="background:#c8102e"></i>গণিত</span><span><i style="background:#8250df"></i>সাধারণ জ্ঞান</span></div>
+    <div class="srow"><span class="y">২০২৬</span><div class="sbar"><div style="width:25.555555555555554%;background:#0969da" title="বাংলা: 23">২৬%</div><div style="width:27.77777777777778%;background:#1a7f37" title="English: 25">২৮%</div><div style="width:22.22222222222222%;background:#c8102e" title="গণিত: 20">২২%</div><div style="width:24.444444444444443%;background:#8250df" title="সাধারণ জ্ঞান: 22">২৪%</div></div></div><div class="srow"><span class="y">২০২৪</span><div class="sbar"><div style="width:25.892857142857146%;background:#0969da" title="বাংলা: 58">২৬%</div><div style="width:28.125%;background:#1a7f37" title="English: 63">২৮%</div><div style="width:26.785714285714285%;background:#c8102e" title="গণিত: 60">২৭%</div><div style="width:19.196428571428573%;background:#8250df" title="সাধারণ জ্ঞান: 43">১৯%</div></div></div><div class="srow"><span class="y">২০২২</span><div class="sbar"><div style="width:21.25%;background:#0969da" title="বাংলা: 51">২১%</div><div style="width:25%;background:#1a7f37" title="English: 60">২৫%</div><div style="width:24.166666666666668%;background:#c8102e" title="গণিত: 58">২৪%</div><div style="width:29.583333333333332%;background:#8250df" title="সাধারণ জ্ঞান: 71">৩০%</div></div></div><div class="srow"><span class="y">২০১৯</span><div class="sbar"><div style="width:25.3125%;background:#0969da" title="বাংলা: 81">২৫%</div><div style="width:25%;background:#1a7f37" title="English: 80">২৫%</div><div style="width:25%;background:#c8102e" title="গণিত: 80">২৫%</div><div style="width:24.6875%;background:#8250df" title="সাধারণ জ্ঞান: 79">২৫%</div></div></div><div class="srow"><span class="y">২০১৮</span><div class="sbar"><div style="width:24.791666666666668%;background:#0969da" title="বাংলা: 119">২৫%</div><div style="width:25%;background:#1a7f37" title="English: 120">২৫%</div><div style="width:25%;background:#c8102e" title="গণিত: 120">২৫%</div><div style="width:25.208333333333332%;background:#8250df" title="সাধারণ জ্ঞান: 121">২৫%</div></div></div><div class="srow"><span class="y">২০১৬</span><div class="sbar"><div style="width:27.500000000000004%;background:#0969da" title="বাংলা: 22">২৮%</div><div style="width:26.25%;background:#1a7f37" title="English: 21">২৬%</div><div style="width:25%;background:#c8102e" title="গণিত: 20">২৫%</div><div style="width:21.25%;background:#8250df" title="সাধারণ জ্ঞান: 17">২১%</div></div></div><div class="srow"><span class="y">২০১৫</span><div class="sbar"><div style="width:25.3125%;background:#0969da" title="বাংলা: 81">২৫%</div><div style="width:25.624999999999996%;background:#1a7f37" title="English: 82">২৬%</div><div style="width:25%;background:#c8102e" title="গণিত: 80">২৫%</div><div style="width:24.0625%;background:#8250df" title="সাধারণ জ্ঞান: 77">২৪%</div></div></div><div class="srow"><span class="y">২০১৪</span><div class="sbar"><div style="width:25.391849529780565%;background:#0969da" title="বাংলা: 81">২৫%</div><div style="width:25.07836990595611%;background:#1a7f37" title="English: 80">২৫%</div><div style="width:25.07836990595611%;background:#c8102e" title="গণিত: 80">২৫%</div><div style="width:24.45141065830721%;background:#8250df" title="সাধারণ জ্ঞান: 78">২৪%</div></div></div><div class="srow"><span class="y">২০১৩</span><div class="sbar"><div style="width:21.594982078853047%;background:#0969da" title="বাংলা: 241">২২%</div><div style="width:21.50537634408602%;background:#1a7f37" title="English: 240">২২%</div><div style="width:20.161290322580644%;background:#c8102e" title="গণিত: 225">২০%</div><div style="width:36.73835125448029%;background:#8250df" title="সাধারণ জ্ঞান: 410">৩৭%</div></div></div><div class="srow"><span class="y">২০১২</span><div class="sbar"><div style="width:18.75%;background:#0969da" title="বাংলা: 60">১৯%</div><div style="width:18.75%;background:#1a7f37" title="English: 60">১৯%</div><div style="width:18.75%;background:#c8102e" title="গণিত: 60">১৯%</div><div style="width:43.75%;background:#8250df" title="সাধারণ জ্ঞান: 140">৪৪%</div></div></div><div class="srow"><span class="y">২০১০</span><div class="sbar"><div style="width:23.119777158774372%;background:#0969da" title="বাংলা: 166">২৩%</div><div style="width:23.53760445682451%;background:#1a7f37" title="English: 169">২৪%</div><div style="width:21.309192200557103%;background:#c8102e" title="গণিত: 153">২১%</div><div style="width:32.03342618384401%;background:#8250df" title="সাধারণ জ্ঞান: 230">৩২%</div></div></div><div class="srow"><span class="y">২০০৮</span><div class="sbar"><div style="width:20%;background:#0969da" title="বাংলা: 48">২০%</div><div style="width:25%;background:#1a7f37" title="English: 60">২৫%</div><div style="width:30%;background:#c8102e" title="গণিত: 72">৩০%</div><div style="width:25%;background:#8250df" title="সাধারণ জ্ঞান: 60">২৫%</div></div></div><div class="srow"><span class="y">২০০৭</span><div class="sbar"><div style="width:19.166666666666668%;background:#0969da" title="বাংলা: 46">১৯%</div><div style="width:20.416666666666668%;background:#1a7f37" title="English: 49">২০%</div><div style="width:20.416666666666668%;background:#c8102e" title="গণিত: 49">২০%</div><div style="width:40%;background:#8250df" title="সাধারণ জ্ঞান: 96">৪০%</div></div></div><div class="srow"><span class="y">২০০৬</span><div class="sbar"><div style="width:23.26530612244898%;background:#0969da" title="বাংলা: 57">২৩%</div><div style="width:20.408163265306122%;background:#1a7f37" title="English: 50">২০%</div><div style="width:22.040816326530614%;background:#c8102e" title="গণিত: 54">২২%</div><div style="width:34.285714285714285%;background:#8250df" title="সাধারণ জ্ঞান: 84">৩৪%</div></div></div><div class="srow"><span class="y">২০০৫</span><div class="sbar"><div style="width:23.333333333333332%;background:#0969da" title="বাংলা: 49">২৩%</div><div style="width:17.61904761904762%;background:#1a7f37" title="English: 37">১৮%</div><div style="width:20.952380952380953%;background:#c8102e" title="গণিত: 44">২১%</div><div style="width:38.095238095238095%;background:#8250df" title="সাধারণ জ্ঞান: 80">৩৮%</div></div></div>
+    <div class="note">২০১৪ সাল থেকে চার বিষয়ের বণ্টন মোটামুটি সমান (প্রতিটি প্রায় ২০–২৫%)। ২০২৫ বিধিমালায় বাংলা ও English-এর নম্বর ২৫ করে, তাই <b>ভাষা দুটিতে মোট ৫০ নম্বর</b> — প্রস্তুতির বেশি সময় এখানে দিন।</div>
+  </div>
+  <div class="card"><h2>বাংলা — কোন টপিক কতবার এসেছে</h2><p class="small">বার = সব প্রশ্নপত্রে মোট উপস্থিতি · "২০১৮+" = সাম্প্রতিক পরীক্ষায়। টপিকে ক্লিক করলে নোট ও টেস্ট খুলবে।</p><a class="hbar" href="pta-syllabus.html#p3" style="text-decoration:none;color:inherit"><span class="l">আধুনিক যুগের কবি-সাহিত্যিক ও রচনা</span><div class="b"><div style="width:100%;background:#0969da"></div><em>১৬৩ · ২০১৮+: ৩৪</em></div></a><a class="hbar" href="pta-syllabus.html#p12" style="text-decoration:none;color:inherit"><span class="l">সমার্থক ও বিপরীতার্থক শব্দ</span><div class="b"><div style="width:94.47852760736197%;background:#0969da"></div><em>১৫৪ · ২০১৮+: ৩৭</em></div></a><a class="hbar" href="pta-syllabus.html#p13" style="text-decoration:none;color:inherit"><span class="l">বাগধারা, প্রবাদ ও এক কথায় প্রকাশ</span><div class="b"><div style="width:90.79754601226993%;background:#0969da"></div><em>১৪৮ · ২০১৮+: ৫২</em></div></a><a class="hbar" href="pta-syllabus.html#p11" style="text-decoration:none;color:inherit"><span class="l">বানান, শুদ্ধ বাক্য ও ণত্ব-ষত্ব বিধান</span><div class="b"><div style="width:84.04907975460122%;background:#0969da"></div><em>১৩৭ · ২০১৮+: ৩১</em></div></a><a class="hbar" href="pta-syllabus.html#p7" style="text-decoration:none;color:inherit"><span class="l">সমাস</span><div class="b"><div style="width:65.03067484662577%;background:#0969da"></div><em>১০৬ · ২০১৮+: ১৭</em></div></a><a class="hbar" href="pta-syllabus.html#p8" style="text-decoration:none;color:inherit"><span class="l">কারক ও বিভক্তি</span><div class="b"><div style="width:63.80368098159509%;background:#0969da"></div><em>১০৪ · ২০১৮+: ১৪</em></div></a><a class="hbar" href="pta-syllabus.html#p6" style="text-decoration:none;color:inherit"><span class="l">সন্ধি</span><div class="b"><div style="width:49.079754601226995%;background:#0969da"></div><em>৮০ · ২০১৮+: ১৯</em></div></a><a class="hbar" href="pta-syllabus.html#p2" style="text-decoration:none;color:inherit"><span class="l">রবীন্দ্রনাথ ঠাকুর ও কাজী নজরুল ইসলাম</span><div class="b"><div style="width:39.87730061349693%;background:#0969da"></div><em>৬৫ · ২০১৮+: ৯</em></div></a><a class="hbar" href="pta-syllabus.html#p10" style="text-decoration:none;color:inherit"><span class="l">পদ ও শব্দের শ্রেণিবিভাগ</span><div class="b"><div style="width:32.515337423312886%;background:#0969da"></div><em>৫৩ · ২০১৮+: ৩২</em></div></a><a class="hbar" href="pta-syllabus.html#p9" style="text-decoration:none;color:inherit"><span class="l">প্রকৃতি-প্রত্যয় ও উপসর্গ</span><div class="b"><div style="width:25.153374233128833%;background:#0969da"></div><em>৪১ · ২০১৮+: ১৮</em></div></a><a class="hbar" href="pta-syllabus.html#p1" style="text-decoration:none;color:inherit"><span class="l">বাংলা ভাষা ও সাহিত্যের ইতিহাস</span><div class="b"><div style="width:22.085889570552148%;background:#0969da"></div><em>৩৬ · ২০১৮+: ১৬</em></div></a><a class="hbar" href="pta-syllabus.html#p14" style="text-decoration:none;color:inherit"><span class="l">বাক্য, বাচ্য, উক্তি, যতিচিহ্ন ও ক্রিয়ার কাল</span><div class="b"><div style="width:22.085889570552148%;background:#0969da"></div><em>৩৬ · ২০১৮+: ২৭</em></div></a><a class="hbar" href="pta-syllabus.html#p4" style="text-decoration:none;color:inherit"><span class="l">ভাষা আন্দোলন, মুক্তিযুদ্ধভিত্তিক সাহিত্য ও পত্রপত্রিকা</span><div class="b"><div style="width:18.404907975460123%;background:#0969da"></div><em>৩০ · ২০১৮+: ১০</em></div></a><a class="hbar" href="pta-syllabus.html#p5" style="text-decoration:none;color:inherit"><span class="l">ধ্বনি, বর্ণ ও ধ্বনি পরিবর্তন</span><div class="b"><div style="width:18.404907975460123%;background:#0969da"></div><em>৩০ · ২০১৮+: ১৬</em></div></a></div>
+  <div class="card"><h2>English — কোন টপিক কতবার এসেছে</h2><p class="small">বার = সব প্রশ্নপত্রে মোট উপস্থিতি · "২০১৮+" = সাম্প্রতিক পরীক্ষায়। টপিকে ক্লিক করলে নোট ও টেস্ট খুলবে।</p><a class="hbar" href="pta-syllabus.html#p15" style="text-decoration:none;color:inherit"><span class="l">Parts of Speech: Noun, Pronoun, Adjective, Adverb</span><div class="b"><div style="width:100%;background:#1a7f37"></div><em>২০৫ · ২০১৮+: ৬৮</em></div></a><a class="hbar" href="pta-syllabus.html#p19" style="text-decoration:none;color:inherit"><span class="l">Voice &amp; Narration</span><div class="b"><div style="width:85.85365853658537%;background:#1a7f37"></div><em>১৭৬ · ২০১৮+: ২৬</em></div></a><a class="hbar" href="pta-syllabus.html#p23" style="text-decoration:none;color:inherit"><span class="l">Spelling &amp; Error Detection</span><div class="b"><div style="width:75.1219512195122%;background:#1a7f37"></div><em>১৫৪ · ২০১৮+: ২৫</em></div></a><a class="hbar" href="pta-syllabus.html#p17" style="text-decoration:none;color:inherit"><span class="l">Preposition &amp; Appropriate Preposition</span><div class="b"><div style="width:71.70731707317073%;background:#1a7f37"></div><em>১৪৭ · ২০১৮+: ২৮</em></div></a><a class="hbar" href="pta-syllabus.html#p22" style="text-decoration:none;color:inherit"><span class="l">Vocabulary: One-word Substitution, Idioms &amp; Phrases</span><div class="b"><div style="width:70.24390243902438%;background:#1a7f37"></div><em>১৪৪ · ২০১৮+: ৬০</em></div></a><a class="hbar" href="pta-syllabus.html#p21" style="text-decoration:none;color:inherit"><span class="l">Synonyms &amp; Antonyms</span><div class="b"><div style="width:63.41463414634146%;background:#1a7f37"></div><em>১৩০ · ২০১৮+: ৪০</em></div></a><a class="hbar" href="pta-syllabus.html#p16" style="text-decoration:none;color:inherit"><span class="l">Verb, Tense &amp; Subject-Verb Agreement</span><div class="b"><div style="width:47.80487804878049%;background:#1a7f37"></div><em>৯৮ · ২০১৮+: ৩৭</em></div></a><a class="hbar" href="pta-syllabus.html#p25" style="text-decoration:none;color:inherit"><span class="l">English Literature &amp; Translation</span><div class="b"><div style="width:35.12195121951219%;background:#1a7f37"></div><em>৭২ · ২০১৮+: ২৯</em></div></a><a class="hbar" href="pta-syllabus.html#p18" style="text-decoration:none;color:inherit"><span class="l">Articles &amp; Determiners</span><div class="b"><div style="width:13.658536585365855%;background:#1a7f37"></div><em>২৮ · ২০১৮+: ১৪</em></div></a><a class="hbar" href="pta-syllabus.html#p20" style="text-decoration:none;color:inherit"><span class="l">Sentence, Clause &amp; Transformation</span><div class="b"><div style="width:13.658536585365855%;background:#1a7f37"></div><em>২৮ · ২০১৮+: ১৬</em></div></a><a class="hbar" href="pta-syllabus.html#p24" style="text-decoration:none;color:inherit"><span class="l">Group Verbs &amp; Phrasal Verbs</span><div class="b"><div style="width:6.829268292682928%;background:#1a7f37"></div><em>১৪ · ২০১৮+: ৫</em></div></a></div>
+  <div class="card"><h2>গণিত — কোন টপিক কতবার এসেছে</h2><p class="small">বার = সব প্রশ্নপত্রে মোট উপস্থিতি · "২০১৮+" = সাম্প্রতিক পরীক্ষায়। টপিকে ক্লিক করলে নোট ও টেস্ট খুলবে।</p><a class="hbar" href="pta-syllabus.html#p36" style="text-decoration:none;color:inherit"><span class="l">বীজগাণিতিক সূত্র ও উৎপাদক</span><div class="b"><div style="width:100%;background:#c8102e"></div><em>১৩৬ · ২০১৮+: ৩১</em></div></a><a class="hbar" href="pta-syllabus.html#p39" style="text-decoration:none;color:inherit"><span class="l">জ্যামিতি</span><div class="b"><div style="width:97.05882352941177%;background:#c8102e"></div><em>১৩২ · ২০১৮+: ৩৬</em></div></a><a class="hbar" href="pta-syllabus.html#p33" style="text-decoration:none;color:inherit"><span class="l">গড় ও বয়স</span><div class="b"><div style="width:76.47058823529412%;background:#c8102e"></div><em>১০৪ · ২০১৮+: ১৫</em></div></a><a class="hbar" href="pta-syllabus.html#p41" style="text-decoration:none;color:inherit"><span class="l">ধারা, সেট ও বিবিধ</span><div class="b"><div style="width:67.64705882352942%;background:#c8102e"></div><em>৯২ · ২০১৮+: ৩৩</em></div></a><a class="hbar" href="pta-syllabus.html#p32" style="text-decoration:none;color:inherit"><span class="l">অনুপাত-সমানুপাত, অংশীদারি ও মিশ্রণ</span><div class="b"><div style="width:66.17647058823529%;background:#c8102e"></div><em>৯০ · ২০১৮+: ১৭</em></div></a><a class="hbar" href="pta-syllabus.html#p28" style="text-decoration:none;color:inherit"><span class="l">ভগ্নাংশ, দশমিক ও সরলীকরণ</span><div class="b"><div style="width:65.44117647058823%;background:#c8102e"></div><em>৮৯ · ২০১৮+: ২৯</em></div></a><a class="hbar" href="pta-syllabus.html#p34" style="text-decoration:none;color:inherit"><span class="l">সময় ও কাজ, নল-চৌবাচ্চা</span><div class="b"><div style="width:63.23529411764706%;background:#c8102e"></div><em>৮৬ · ২০১৮+: ৮</em></div></a><a class="hbar" href="pta-syllabus.html#p29" style="text-decoration:none;color:inherit"><span class="l">শতকরা</span><div class="b"><div style="width:58.82352941176471%;background:#c8102e"></div><em>৮০ · ২০১৮+: ২২</em></div></a><a class="hbar" href="pta-syllabus.html#p30" style="text-decoration:none;color:inherit"><span class="l">লাভ-ক্ষতি</span><div class="b"><div style="width:50%;background:#c8102e"></div><em>৬৮ · ২০১৮+: ৭</em></div></a><a class="hbar" href="pta-syllabus.html#p38" style="text-decoration:none;color:inherit"><span class="l">সমীকরণ ও অসমতা</span><div class="b"><div style="width:45.588235294117645%;background:#c8102e"></div><em>৬২ · ২০১৮+: ৩৩</em></div></a><a class="hbar" href="pta-syllabus.html#p40" style="text-decoration:none;color:inherit"><span class="l">পরিমিতি</span><div class="b"><div style="width:45.588235294117645%;background:#c8102e"></div><em>৬২ · ২০১৮+: ২১</em></div></a><a class="hbar" href="pta-syllabus.html#p31" style="text-decoration:none;color:inherit"><span class="l">সরল ও চক্রবৃদ্ধি মুনাফা</span><div class="b"><div style="width:32.35294117647059%;background:#c8102e"></div><em>৪৪ · ২০১৮+: ১৫</em></div></a><a class="hbar" href="pta-syllabus.html#p27" style="text-decoration:none;color:inherit"><span class="l">ল.সা.গু ও গ.সা.গু</span><div class="b"><div style="width:27.941176470588236%;background:#c8102e"></div><em>৩৮ · ২০১৮+: ২২</em></div></a><a class="hbar" href="pta-syllabus.html#p35" style="text-decoration:none;color:inherit"><span class="l">সময়-দূরত্ব-গতিবেগ</span><div class="b"><div style="width:22.794117647058822%;background:#c8102e"></div><em>৩১ · ২০১৮+: ১০</em></div></a><a class="hbar" href="pta-syllabus.html#p37" style="text-decoration:none;color:inherit"><span class="l">সূচক, লগারিদম ও বর্গমূল</span><div class="b"><div style="width:22.794117647058822%;background:#c8102e"></div><em>৩১ · ২০১৮+: ২২</em></div></a><a class="hbar" href="pta-syllabus.html#p26" style="text-decoration:none;color:inherit"><span class="l">সংখ্যা ও বিভাজ্যতা</span><div class="b"><div style="width:22.058823529411764%;background:#c8102e"></div><em>৩০ · ২০১৮+: ১৭</em></div></a></div>
+  <div class="card"><h2>সাধারণ জ্ঞান — কোন টপিক কতবার এসেছে</h2><p class="small">বার = সব প্রশ্নপত্রে মোট উপস্থিতি · "২০১৮+" = সাম্প্রতিক পরীক্ষায়। টপিকে ক্লিক করলে নোট ও টেস্ট খুলবে।</p><a class="hbar" href="pta-syllabus.html#p53" style="text-decoration:none;color:inherit"><span class="l">সাধারণ বিজ্ঞান</span><div class="b"><div style="width:100%;background:#8250df"></div><em>৫০৬ · ২০১৮+: ৪৮</em></div></a><a class="hbar" href="pta-syllabus.html#p51" style="text-decoration:none;color:inherit"><span class="l">বিশ্ব ভূগোল, দেশ ও ইতিহাস</span><div class="b"><div style="width:41.699604743083%;background:#8250df"></div><em>২১১ · ২০১৮+: ৩২</em></div></a><a class="hbar" href="pta-syllabus.html#p46" style="text-decoration:none;color:inherit"><span class="l">বাংলাদেশের ভূগোল ও প্রাকৃতিক সম্পদ</span><div class="b"><div style="width:22.33201581027668%;background:#8250df"></div><em>১১৩ · ২০১৮+: ২০</em></div></a><a class="hbar" href="pta-syllabus.html#p42" style="text-decoration:none;color:inherit"><span class="l">প্রাচীন থেকে ব্রিটিশ আমলের বাংলা</span><div class="b"><div style="width:21.14624505928854%;background:#8250df"></div><em>১০৭ · ২০১৮+: ২০</em></div></a><a class="hbar" href="pta-syllabus.html#p52" style="text-decoration:none;color:inherit"><span class="l">সমসাময়িক বিষয়, পুরস্কার ও খেলাধুলা</span><div class="b"><div style="width:19.960474308300398%;background:#8250df"></div><em>১০১ · ২০১৮+: ২০</em></div></a><a class="hbar" href="pta-syllabus.html#p44" style="text-decoration:none;color:inherit"><span class="l">মহান মুক্তিযুদ্ধ ১৯৭১</span><div class="b"><div style="width:17.786561264822133%;background:#8250df"></div><em>৯০ · ২০১৮+: ৩১</em></div></a><a class="hbar" href="pta-syllabus.html#p50" style="text-decoration:none;color:inherit"><span class="l">আন্তর্জাতিক সংস্থা ও চুক্তি</span><div class="b"><div style="width:15.612648221343871%;background:#8250df"></div><em>৭৯ · ২০১৮+: ২২</em></div></a><a class="hbar" href="pta-syllabus.html#p48" style="text-decoration:none;color:inherit"><span class="l">বাংলাদেশের সংস্কৃতি, ঐতিহ্য ও জাতীয় বিষয়াবলি</span><div class="b"><div style="width:15.217391304347828%;background:#8250df"></div><em>৭৭ · ২০১৮+: ৩১</em></div></a><a class="hbar" href="pta-syllabus.html#p54" style="text-decoration:none;color:inherit"><span class="l">তথ্য ও যোগাযোগ প্রযুক্তি</span><div class="b"><div style="width:14.82213438735178%;background:#8250df"></div><em>৭৫ · ২০১৮+: ২৮</em></div></a><a class="hbar" href="pta-syllabus.html#p45" style="text-decoration:none;color:inherit"><span class="l">সংবিধান, সরকার ও প্রশাসন</span><div class="b"><div style="width:12.25296442687747%;background:#8250df"></div><em>৬২ · ২০১৮+: ১৩</em></div></a><a class="hbar" href="pta-syllabus.html#p43" style="text-decoration:none;color:inherit"><span class="l">ভাষা আন্দোলন ও স্বাধীনতা আন্দোলন</span><div class="b"><div style="width:9.683794466403162%;background:#8250df"></div><em>৪৯ · ২০১৮+: ২২</em></div></a><a class="hbar" href="pta-syllabus.html#p55" style="text-decoration:none;color:inherit"><span class="l">পরিবেশ, জলবায়ু ও দুর্যোগ</span><div class="b"><div style="width:9.090909090909092%;background:#8250df"></div><em>৪৬ · ২০১৮+: ১৫</em></div></a><a class="hbar" href="pta-syllabus.html#p49" style="text-decoration:none;color:inherit"><span class="l">প্রাথমিক শিক্ষা ও শিক্ষাব্যবস্থা</span><div class="b"><div style="width:8.893280632411066%;background:#8250df"></div><em>৪৫ · ২০১৮+: ২০</em></div></a><a class="hbar" href="pta-syllabus.html#p47" style="text-decoration:none;color:inherit"><span class="l">বাংলাদেশের অর্থনীতি ও উন্নয়ন</span><div class="b"><div style="width:7.114624505928854%;background:#8250df"></div><em>৩৬ · ২০১৮+: ১৪</em></div></a><a class="hbar" href="pta-syllabus.html#p56" style="text-decoration:none;color:inherit"><span class="l">চট্টগ্রাম জেলা পরিচিতি</span><div class="b"><div style="width:2.1739130434782608%;background:#8250df"></div><em>১১</em></div></a></div>
+  <div class="card">
+    <h2>🔁 সবচেয়ে বেশি বার আসা প্রশ্ন (শীর্ষ ৪০)</h2>
+    <p>একই প্রশ্ন বিভিন্ন সালে ও জেলায় বারবার এসেছে — এগুলো অবশ্যই মুখস্থ রাখুন।</p>
+    <div class="tw"><table><tr><th>প্রশ্ন</th><th>উত্তর</th><th>কতবার</th></tr><tr><td>বৃত্তস্থ চতুর্ভুজের একটি কোণ ৭০° হলে বিপরীত কোণটির মান কত?</td><td><b>১১০°</b></td><td>৩ বার (২০০৭, ২০০৬, ২০০৫)</td></tr><tr><td>কোনটি শুদ্ধ বানান?</td><td><b>Grievance</b></td><td>৩ বার (২০১২, ২০১০, ২০০৮)</td></tr><tr><td>মাটির উর্বরতা বৃদ্ধিতে সাহায্য করে বায়ুর -</td><td><b>নাইট্রোজেন</b></td><td>৩ বার (২০১৩, ২০০৬)</td></tr><tr><td>মহাস্থানগড় কোন নদীর তীরে অবস্থিত?</td><td><b>করতোয়া</b></td><td>২ বার (২০০৮, ২০০৫)</td></tr><tr><td>কোনটি শুদ্ধ বানান?</td><td><b>Commentary</b></td><td>২ বার (২০০৭, ২০০৬)</td></tr><tr><td>লালবাগ কেল্লার আদি নাম -</td><td><b>আওরঙ্গবাদ দুর্গ</b></td><td>২ বার (২০১৩, ২০০৬)</td></tr><tr><td>কোন সংখ্যার সাথে ৩ যোগ করলে যোগফল ২৪, ৩৬ ও ৪৮ দ্বারা বিভাজ্য হবে?</td><td><b>১৪১</b></td><td>২ বার (২০০৭, ২০০৬)</td></tr><tr><td>একটি সরল দোলককে পৃথিবীর কেন্দ্রে নিলে তার দোলনকাল কত হবে?</td><td><b>অসীম</b></td><td>২ বার (২০১৩, ২০০৬)</td></tr><tr><td>‘নীল আকাশের নিচে আমি রাস্তা চলেছি একা’ - বাক্যে নিম্নরেখ শব্দটি কোন কারকে কোন বিভক্তি?</td><td><b>করণে শূন্য</b></td><td>২ বার (২০১০, ২০০৬)</td></tr><tr><td>একটি দ্রব্য ৩৮০ টাকায় বিক্রয় করায় ২০ টাকা ক্ষতি হলো। ক্ষতির শতকরা হার কত?</td><td><b>৫%</b></td><td>২ বার (২০১৩, ২০০৭)</td></tr><tr><td>কোনো ত্রিভুজের বাহুগুলোর লম্বদ্বিখণ্ডক তিনটি যে বিন্দুতে ছেদ করে তাকে বলে-</td><td><b>পরিকেন্দ্র</b></td><td>২ বার (২০১৩, ২০০৮)</td></tr><tr><td>Noun of the word 'Break' is-</td><td><b>Breach</b></td><td>২ বার (২০১৪, ২০০৮)</td></tr><tr><td>কোনো ত্রিভুজের তিন কোণের সমদ্বিখণ্ডকগুলো যে বিন্দুতে ছেদ করে, তাকে বলে -</td><td><b>অন্তঃকেন্দ্র</b></td><td>২ বার (২০১৩, ২০০৮)</td></tr><tr><td>(০.০১)² এর মান কোন ভগ্নাংশটির সমান?</td><td><b>১/১০০০০</b></td><td>২ বার (২০১৩, ২০০৮)</td></tr><tr><td>তাপে কোন ভিটামিন নষ্ট হয়?</td><td><b>ভিটামিন সি</b></td><td>২ বার (২০১৩, ২০০৮)</td></tr><tr><td>পৃথিবীর বৃহত্তম নদী কোনটি?</td><td><b>আমাজান</b></td><td>২ বার (২০১০, ২০০৮)</td></tr><tr><td>কোনটি শুদ্ধ বানান?</td><td><b>Adulteration</b></td><td>২ বার (২০১৩, ২০০৮)</td></tr><tr><td>'পর্বত'-এর সমার্থক শব্দ নয় -</td><td><b>শিলা</b></td><td>২ বার (২০১২, ২০১০)</td></tr><tr><td>'কিরণ' -এর সমার্থক শব্দ নয়-</td><td><b>রবি</b></td><td>২ বার (২০১৩, ২০১০)</td></tr><tr><td>মডেমের মাধ্যমে কম্পিউটারের সাথে-</td><td><b>টেলিফোন লাইনের সংযোগ সাধন হয়</b></td><td>২ বার (২০১২, ২০১০)</td></tr><tr><td>কোনটি শুদ্ধ বানান?</td><td><b>তিতিক্ষা</b></td><td>২ বার (২০১৫, ২০১০)</td></tr><tr><td>২০ জন বালক ও ১৫ জন বালিকার গড় বয়স ১৫ বছর। বালকদের গড় বয়স ১৫.৫ বছর হলে, বালিকাদের গড় বয়স কত?</td><td><b>১৪ বছর ৪ মাস</b></td><td>২ বার (২০১৩, ২০১০)</td></tr><tr><td>ক ও খ এর বেতনের অনুপাত ৭ : ৫. ক, খ অপেক্ষা ৪০০ টাকা বেশি বেতন পেলে, খ এর বেতন কত?</td><td><b>১০০০ টাকা</b></td><td>২ বার (২০১২, ২০১০)</td></tr><tr><td>পাতা পীত বর্ণ ধারণ করে কিসের অভাবে?</td><td><b>নাইট্রোজেন</b></td><td>২ বার (২০১৩, ২০১০)</td></tr><tr><td>বটের বীজের বিস্তার ঘটে কিসের সাহায্যে?</td><td><b>পাখি</b></td><td>২ বার (২০১৩, ২০১০)</td></tr><tr><td>একটি পেন্ডুলাম ঘড়ি বিষুবরেখা থেকে মেরুতে নিলে ঘড়িটি-</td><td><b>ফাস্ট হবে</b></td><td>২ বার (২০১৩, ২০১২)</td></tr><tr><td>“He asked me when the next letter would come.” বাক্যের direct speech হচ্ছে-</td><td><b>He said to me, “When will the next letter come?”</b></td><td>২ বার (২০১৪, ২০১২)</td></tr><tr><td>কাজের একক-</td><td><b>জুল</b></td><td>২ বার (২০১৪, ২০১৩)</td></tr><tr><td>কোনটি সামাজিক পরিবর্তনের উপাদান নয়?</td><td><b>বাসস্থান</b></td><td>২ বার (২০১৪, ২০১৩)</td></tr><tr><td>একটি সরলরেখার উপর অঙ্কিত বর্গের ক্ষেত্রফল ঐ সরলরেখার এক-চতুর্থাংশের উপর অঙ্কিত বর্গের ক্ষেত্রফলের কত গুণ?</td><td><b>১৬</b></td><td>২ বার (২০১৪, ২০১৩)</td></tr><tr><td>x + y = 12 এবং x - y = 2 হলে xy এর মান কত?</td><td><b>35</b></td><td>২ বার (২০১৪, ২০১৩)</td></tr><tr><td>Identify the correct passive form of 'He is going to open a shop.'</td><td><b>A shop is going to be opened by him.</b></td><td>২ বার (২০১৮, ২০১৩)</td></tr></table></div>
+  </div>
+</section>
+
+<!-- TEST -->
+<section class="pane" id="test">
+  <div class="card">
+    <h2>📝 মডেল টেস্ট ও অনুশীলন</h2>
+    <div class="grid">
+      <a class="tile" href="pta-past-papers.html#model" style="border-color:var(--g);background:var(--g2)"><div class="i">🏁</div><b>পূর্ণ মডেল টেস্ট</b><span>২০২৫ প্যাটার্ন: বাংলা ২৫ + English ২৫ + গণিত ২০ + সাধারণ জ্ঞান ২০ = ৯০ প্রশ্ন, ৯০ মিনিট। প্রতিবার নতুন প্রশ্ন।</span></a>
+      <a class="tile" href="pta-past-papers.html"><div class="i">🗂️</div><b>সাল/সেট অনুযায়ী পূর্ণ পরীক্ষা</b><span>যেকোনো বিগত সেট আসল সময় ধরে দিন। 📍 চিহ্নিত সেটগুলো চট্টগ্রামের।</span></a>
+      <a class="tile" href="pta-syllabus.html"><div class="i">📚</div><b>টপিকভিত্তিক টেস্ট</b><span>প্রতিটি টপিকে ২০টি প্রশ্ন, প্রতিবার নতুন সেট — দুর্বল টপিক ধরে ধরে ঠিক করুন।</span></a>
+      <a class="tile" href="pta-past-papers.html#wrong"><div class="i">❌</div><b>ভুলের খাতা</b><span>আগে ভুল করা প্রশ্নগুলো আবার অনুশীলন করুন।</span></a>
+    </div>
+  </div>
+  <div class="card">
+    <h2>📈 আপনার সাম্প্রতিক টেস্ট</h2>
+    <div id="hist" class="tw"></div>
+  </div>
+  <div class="card">
+    <h2>টেস্ট দেওয়ার নিয়ম</h2>
+    <ol>
+      <li>প্রথম ২ সপ্তাহ টপিক টেস্ট দিন (নোট পড়ে → টেস্ট → ভুলের ব্যাখ্যা)।</li>
+      <li>৩য় সপ্তাহ থেকে প্রতি ৩ দিনে একটি পূর্ণ মডেল টেস্ট, শেষ ২ সপ্তাহে প্রতিদিন একটি।</li>
+      <li>প্রতিটি টেস্টের পর ভুলের খাতা রিভিশন করুন; একই ভুল দ্বিতীয়বার যেন না হয়।</li>
+      <li>লক্ষ্য: পরপর ৫টি মডেল টেস্টে নেট ৭০+ এলে আপনি নিরাপদ অবস্থানে।</li>
+    </ol>
+  </div>
+</section>
+
+<!-- PLAN -->
+<section class="pane" id="plan">
+  <div class="card">
+    <h2>🗓️ ৮ সপ্তাহের প্রস্তুতি পরিকল্পনা (প্রতিদিন ৪–৫ ঘণ্টা)</h2>
+    <div class="tw"><table>
+      <tr><th>সপ্তাহ</th><th>পড়া</th><th>অনুশীলন</th></tr>
+      <tr><td>১</td><td>বাংলা: ধ্বনি-বর্ণ, বানান, সন্ধি। English: Parts of speech, Noun-Pronoun। গণিত: সংখ্যা, ল.সা.গু-গ.সা.গু, ভগ্নাংশ। সাধারণ জ্ঞান: বাংলাদেশের ভূগোল</td><td>প্রতিদিন টপিক টেস্ট</td></tr>
+      <tr><td>২</td><td>বাংলা: সমাস, কারক-বিভক্তি, প্রকৃতি-প্রত্যয়। English: Tense, Subject-verb agreement। গণিত: শতকরা, লাভ-ক্ষতি। সাধারণ জ্ঞান: ভাষা আন্দোলন ও মুক্তিযুদ্ধ</td><td>টপিক টেস্ট + ২০২৬ সালের সেট</td></tr>
+      <tr><td>৩</td><td>বাংলা: বাগধারা, সমার্থক-বিপরীত, এক কথায় প্রকাশ। English: Voice, Narration, Preposition। গণিত: অনুপাত, গড়, বয়স। সাধারণ জ্ঞান: সংবিধান</td><td>মডেল টেস্ট ১</td></tr>
+      <tr><td>৪</td><td>বাংলা সাহিত্য: প্রাচীন-মধ্যযুগ, রবীন্দ্রনাথ, নজরুল। English: Synonym-Antonym, Spelling, Idioms। গণিত: সুদ, সময়-কাজ, সময়-দূরত্ব। সাধারণ জ্ঞান: আন্তর্জাতিক সংস্থা</td><td>মডেল টেস্ট ২–৩ · ২০২৪ (৩য় ধাপ, চট্টগ্রাম) সেট</td></tr>
+      <tr><td>৫</td><td>বাংলা সাহিত্য: আধুনিক লেখক ও গ্রন্থ। English: Sentence correction, Right form। গণিত: বীজগণিত, সূচক-লগ। দৈনন্দিন বিজ্ঞান</td><td>মডেল টেস্ট ৪–৫</td></tr>
+      <tr><td>৬</td><td>গণিত: জ্যামিতি ও পরিমিতি। সাধারণ জ্ঞান: প্রাথমিক শিক্ষা, সাম্প্রতিক বিষয়, 📍 চট্টগ্রাম জেলা</td><td>একদিন পর পর মডেল টেস্ট · ২০০৫–২০০৭ চট্টগ্রাম সেট</td></tr>
+      <tr><td>৭</td><td>সব বিষয় রিভিশন, "বারবার আসা প্রশ্ন" তালিকা মুখস্থ, ভুলের খাতা</td><td>প্রতিদিন মডেল টেস্ট</td></tr>
+      <tr><td>৮</td><td>চূড়ান্ত রিভিশন: সূত্র, বানান, বাগধারা, সাম্প্রতিক তথ্য। ভাইভা প্রস্তুতি শুরু</td><td>প্রতিদিন মডেল টেস্ট, সময় মেনে</td></tr>
+    </table></div>
+    <h3>প্রতিদিনের রুটিন</h3>
+    <ul>
+      <li><b>সকাল (১.৫ ঘণ্টা):</b> গণিত — নতুন টপিক + ২০টি অঙ্ক</li>
+      <li><b>দুপুর (১ ঘণ্টা):</b> বাংলা ব্যাকরণ/সাহিত্য</li>
+      <li><b>বিকেল (১ ঘণ্টা):</b> English Grammar + ১৫টি নতুন শব্দ</li>
+      <li><b>রাত (১ ঘণ্টা):</b> সাধারণ জ্ঞান + ১টি টপিক টেস্ট + ভুলের খাতা</li>
+    </ul>
+    <h3>✅ চূড়ান্ত চেকলিস্ট</h3>
+    <ul class="check" id="chk">
+      <li><label><input type="checkbox" data-c="0"> সিলেবাসের ৫৬টি টপিক অন্তত একবার পড়া শেষ</label></li>
+      <li><label><input type="checkbox" data-c="1"> প্রতিটি টপিক টেস্টে ৭০%+</label></li>
+      <li><label><input type="checkbox" data-c="2"> বারবার আসা ৪০টি প্রশ্ন মুখস্থ</label></li>
+      <li><label><input type="checkbox" data-c="3"> চট্টগ্রামের ৫টি বিগত সেট সমাধান</label></li>
+      <li><label><input type="checkbox" data-c="4"> কমপক্ষে ১০টি পূর্ণ মডেল টেস্ট</label></li>
+      <li><label><input type="checkbox" data-c="5"> শেষ ৫টি মডেল টেস্টে নেট ৭০+</label></li>
+      <li><label><input type="checkbox" data-c="6"> প্রবেশপত্র ডাউনলোড ও পরীক্ষাকেন্দ্র আগে দেখে আসা</label></li>
+      <li><label><input type="checkbox" data-c="7"> ভাইভার কাগজপত্র প্রস্তুত</label></li>
+    </ul>
+  </div>
+  <div class="card">
+    <h2>🎯 পরীক্ষার হলের কৌশল</h2>
+    <ol>
+      <li>সাধারণ জ্ঞান (১০ মিনিট) → বাংলা (১৫) → English (১৫) → গণিত (৪০) → শেষ ১০ মিনিট রিভিউ।</li>
+      <li>৪টির মধ্যে ২টি অপশন বাদ দিতে পারলে উত্তর দিন, নাহলে ছেড়ে দিন।</li>
+      <li>OMR-এ রোল, সেট কোড ও প্রতিটি বৃত্ত সম্পূর্ণ ভরাট করুন; কাটাকাটি করবেন না।</li>
+      <li>৮০–৮৫টি প্রশ্নের উত্তর দিয়ে ৯০% নির্ভুল থাকলে নেট ৭০+ নিশ্চিত হয়।</li>
+    </ol>
+  </div>
+</section>
+
+<!-- VIVA -->
+<section class="pane" id="viva">
+  <div class="card">
+    <h2>🎤 ভাইভা (১০ নম্বর, পাশ ৫)</h2>
+    <p>ভাইভা বোর্ড সাধারণত জেলা পর্যায়ে হয় (জেলা প্রশাসক/প্রতিনিধি, জেলা প্রাথমিক শিক্ষা অফিসার ও অন্যান্য সদস্য)। সময় ৫–১০ মিনিট। লিখিত নম্বরের সাথে ভাইভার নম্বর যোগ হয়ে চূড়ান্ত মেধাতালিকা তৈরি হয়, তাই ১ নম্বরও গুরুত্বপূর্ণ।</p>
+    <h3>সম্ভাব্য প্রশ্ন ও উত্তরের ধরন</h3>
+    <dl class="qa">
+      <dt>নিজের পরিচয় দিন।</dt><dd>নাম, উপজেলা ও জেলা, শিক্ষাগত যোগ্যতা ও বিষয় — ১ মিনিটের মধ্যে, স্পষ্ট ও আত্মবিশ্বাসের সাথে বলুন।</dd>
+      <dt>শিক্ষকতা পেশায় কেন আসতে চান?</dt><dd>শিশুদের ভিত্তি গড়ে তোলার দায়িত্ব, নিজ এলাকায় সেবা এবং আগ্রহের কথা বলুন। মুখস্থ শোনাবেন না।</dd>
+      <dt>প্রাথমিক শিক্ষা অধিদপ্তর/মন্ত্রণালয়ের নাম কী? প্রাথমিক শিক্ষা কবে জাতীয়করণ হয়?</dt><dd>প্রাথমিক ও গণশিক্ষা মন্ত্রণালয়; প্রাথমিক শিক্ষা অধিদপ্তর (DPE)। ১৯৭৩ সালে ৩৬,১৬৫টি বিদ্যালয় জাতীয়করণ; ২০১৩ সালে আরও ২৬,১৯৩টি রেজিস্টার্ড বিদ্যালয়।</dd>
+      <dt>শ্রেণিকক্ষে একটি দুষ্টু বা পিছিয়ে পড়া শিশুকে কীভাবে সামলাবেন?</dt><dd>শারীরিক বা মানসিক শাস্তি নিষিদ্ধ — ভালোবাসা, আলাদা যত্ন, অভিভাবকের সাথে যোগাযোগ ও খেলার মাধ্যমে শেখানোর কথা বলুন।</dd>
+      <dt>জাতীয় শিক্ষাক্রম, PEDP, উপবৃত্তি, স্কুল ফিডিং সম্পর্কে জানেন?</dt><dd>সিলেবাসের "প্রাথমিক শিক্ষা" টপিকের নোট দেখুন।</dd>
+      <dt>আপনার পঠিত বিষয়ের একটি প্রশ্ন / ইংরেজিতে নিজের পরিচয়।</dt><dd>অনার্সের বিষয়ের মৌলিক ধারণা ঝালিয়ে নিন; ইংরেজিতে ৪–৫ বাক্যে পরিচয় অনুশীলন করুন।</dd>
+      <dt>একটি ছড়া/কবিতা আবৃত্তি করুন বা জাতীয় সংগীতের প্রথম ৪ লাইন বলুন।</dt><dd>প্রাথমিক স্তরের বই থেকে ২–৩টি ছড়া মুখস্থ রাখুন।</dd>
+      <dt>📍 চট্টগ্রাম সম্পর্কে বলুন / আপনার উপজেলার বিখ্যাত কী?</dt><dd>সিলেবাসের <a href="pta-syllabus.html#p56">"চট্টগ্রাম জেলা"</a> টপিকে ভাইভার সম্ভাব্য প্রশ্নোত্তর দেওয়া আছে। নিজের উপজেলার ইতিহাস, দর্শনীয় স্থান, নদী, বিখ্যাত ব্যক্তি আলাদা করে জেনে যান।</dd>
+    </dl>
+  </div>
+  <div class="card">
+    <h2>📂 ভাইভায় যেসব কাগজ লাগে (বিজ্ঞপ্তি মিলিয়ে নিন)</h2>
+    <ul>
+      <li>লিখিত পরীক্ষার প্রবেশপত্র ও অনলাইন আবেদনের কপি</li>
+      <li>সব শিক্ষাগত সনদ ও নম্বরপত্রের মূল কপি</li>
+      <li>জাতীয় পরিচয়পত্র; ইউনিয়ন পরিষদ/পৌরসভা/সিটি কর্পোরেশন থেকে নাগরিকত্ব ও স্থায়ী ঠিকানার সনদ</li>
+      <li>কোটা দাবি করলে সংশ্লিষ্ট সনদ (মুক্তিযোদ্ধা, প্রতিবন্ধী, ক্ষুদ্র নৃগোষ্ঠী)</li>
+      <li>প্রয়োজনীয় ছবি ও পূরণ করা ফরম (বিজ্ঞপ্তি অনুযায়ী)</li>
+    </ul>
+    <div class="note">পোশাক মার্জিত রাখুন, সময়মতো পৌঁছান, প্রশ্ন না বুঝলে বিনয়ের সাথে আবার জিজ্ঞাসা করুন, না জানলে সৎভাবে "জানা নেই" বলুন।</div>
+  </div>
+</section>
+
+<!-- RES -->
+<section class="pane" id="res">
+  <div class="card">
+    <h2>🔗 অফিসিয়াল সূত্র</h2>
+    <ul>
+      <li><a href="https://dpe.gov.bd" target="_blank" rel="noopener">প্রাথমিক শিক্ষা অধিদপ্তর — dpe.gov.bd</a> (বিজ্ঞপ্তি, ফলাফল, বিধিমালা)</li>
+      <li><a href="https://dpe.teletalk.com.bd" target="_blank" rel="noopener">dpe.teletalk.com.bd</a> (অনলাইন আবেদন ও প্রবেশপত্র)</li>
+      <li><a href="https://mopme.gov.bd" target="_blank" rel="noopener">প্রাথমিক ও গণশিক্ষা মন্ত্রণালয় — mopme.gov.bd</a></li>
+      <li><a href="http://www.chittagong.gov.bd" target="_blank" rel="noopener">চট্টগ্রাম জেলা তথ্য বাতায়ন</a></li>
+      <li><a href="https://www.chakribangla.com" target="_blank" rel="noopener">chakribangla.com</a> (বিগত প্রশ্নের উৎস)</li>
+    </ul>
+    <h2>📖 বই</h2>
+    <ul>
+      <li>NCTB: নবম-দশম শ্রেণির বাংলা ব্যাকরণ ও English Grammar</li>
+      <li>NCTB: ষষ্ঠ–দশম শ্রেণির গণিত ও ষষ্ঠ–অষ্টম শ্রেণির বিজ্ঞান</li>
+      <li>NCTB: বাংলাদেশ ও বিশ্বপরিচয়</li>
+      <li>যেকোনো একটি প্রাথমিক শিক্ষক নিয়োগ গাইড + মাসিক সাম্প্রতিক বিষয়াবলি</li>
+    </ul>
+  </div>
+</section>
+</main>
+<footer>বিগত প্রশ্নের উৎস: chakribangla.com (অফিসিয়াল নয়) · ব্যাখ্যা, নোট ও বিশ্লেষণ নিজস্ব · সর্বশেষ বিজ্ঞপ্তি dpe.gov.bd থেকে মিলিয়ে নিন</footer>
+<script>
+const bn=s=>String(s).replace(/\d/g,d=>'০১২৩৪৫৬৭৮৯'[d]);
+const $=s=>document.querySelector(s);
+const LS={get:(k,d)=>{try{const v=JSON.parse(localStorage.getItem(k));return v==null?d:v}catch(e){return d}},set:(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
+function show(t){if(!document.getElementById(t))t='home';document.querySelectorAll('.pane').forEach(p=>p.classList.toggle('on',p.id===t));document.querySelectorAll('#tabs button').forEach(b=>b.classList.toggle('on',b.dataset.t===t));history.replaceState(null,'','#'+t);window.scrollTo(0,0);}
+document.querySelectorAll('#tabs button').forEach(b=>b.onclick=()=>show(b.dataset.t));
+document.querySelectorAll('[data-go]').forEach(b=>b.onclick=()=>show(b.dataset.go));
+if(location.hash)show(location.hash.slice(1));
+const syl=LS.get('pta-syllabus-v1',{});const done=Object.values(syl).filter(Boolean).length;
+$('#homeProg b').textContent=bn(Math.round(done*100/56))+'%';
+const st=LS.get('pta-pyq',{});const hist=(st.hist||[]).filter(h=>h.tot);
+const mod=hist.filter(h=>h.paper==='model');
+if(mod.length){const b=Math.max(...mod.map(h=>h.net/h.tot*90));$('#homeBest b').textContent=bn(b.toFixed(1))+'/৯০';}
+$('#hist').innerHTML=hist.length?'<table><tr><th>তারিখ</th><th>টেস্ট</th><th>নেট</th><th>%</th></tr>'+hist.slice(-15).reverse().map(h=>'<tr><td>'+(h.d||'')+'</td><td>'+h.t+'</td><td>'+bn((+h.net).toFixed(2))+'/'+bn(h.tot)+'</td><td>'+bn(Math.round(h.net*100/h.tot))+'%</td></tr>').join('')+'</table>':'<p>এখনও কোনো টেস্ট দেননি। <a href="pta-past-papers.html#model">প্রথম মডেল টেস্ট দিন →</a></p>';
+const ck=LS.get('pta-check',{});document.querySelectorAll('#chk input').forEach(c=>{c.checked=!!ck[c.dataset.c];c.onchange=()=>{ck[c.dataset.c]=c.checked;LS.set('pta-check',ck)}});
+</script>
+</body>
+</html>
