@@ -92,6 +92,38 @@ const JOBS=[{
       const w=Object.keys(d.wrong||{}).length;if(w)s.push(['ভুলের খাতায়',BN(w)+'টি']);}catch(e){}
     return s;
   }
+},{
+  id:'pta', icon:'🏫', dir:'',
+  name:'সরকারি প্রাথমিক বিদ্যালয় — সহকারী শিক্ষক (📍 চট্টগ্রাম)',
+  sub:'লিখিত MCQ (৯০ নম্বর, ৯০ মিনিট, −০.২৫) → ভাইভা (১০) · উপজেলাভিত্তিক মেধাতালিকা',
+  pills:['৭৮টি বিগত প্রশ্নপত্র','৫১৬২টি প্রশ্ন','২০০৫–২০২৬'],
+  groups:[
+    {t:'📌 শুরু করুন', items:[
+      ['pta.html','🏠','প্রস্তুতি হাব','সবকিছুর হোম পেজ'],
+      ['pta.html#exam','📋','পরীক্ষার কাঠামো','২০২৫ বিধিমালা, কোটা, সর্বশেষ নিয়োগ চক্র'],
+    ]},
+    {t:'📊 বিশ্লেষণ ও সিলেবাস', items:[
+      ['pta.html#analysis','📊','প্রশ্ন বিশ্লেষণ','টপিকভিত্তিক বণ্টন ও বারবার আসা প্রশ্ন'],
+      ['pta-syllabus.html','📚','সিলেবাস ও টপিক টেস্ট','৫৬টি টপিক — নোট, ২০টির টেস্ট, বিগত প্রশ্ন',true],
+    ]},
+    {t:'📝 বিগত প্রশ্ন ও টেস্ট', items:[
+      ['pta-past-papers.html','🗂️','বিগত প্রশ্ন ও ব্যাখ্যা','৭৮টি সেট — পড়ুন বা টাইমড টেস্ট দিন',true],
+      ['pta-past-papers.html#model','🏁','পূর্ণ মডেল টেস্ট','৯০ প্রশ্ন, ৯০ মিনিট, প্রতিবার নতুন'],
+    ]},
+    {t:'🗓️ প্রস্তুতি', items:[
+      ['pta.html#plan','🗓️','প্রস্তুতি পরিকল্পনা','৮ সপ্তাহের রুটিন'],
+      ['pta.html#viva','🎤','ভাইভা','চট্টগ্রাম ও প্রাথমিক শিক্ষা বিষয়ক প্রশ্ন'],
+      ['pta.html#res','🔗','রিসোর্স','বই ও অফিসিয়াল লিংক'],
+    ]},
+  ],
+  stats(){
+    const s=[];
+    try{const d=JSON.parse(localStorage.getItem('pta-pyq')||'{}');const h=d.hist||[];
+      if(h.length){s.push(['টেস্ট দিয়েছেন',BN(h.length)+'টি']);
+        const best=Math.max(...h.map(x=>x.tot?x.net*100/x.tot:0));s.push(['সেরা',BN(Math.round(best))+'%']);}
+      const w=Object.keys(d.wrong||{}).length;if(w)s.push(['ভুলের খাতায়',BN(w)+'টি']);}catch(e){}
+    return s;
+  }
 }];
 
 const el=document.getElementById('jobs');
